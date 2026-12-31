@@ -1,11 +1,6 @@
 name: Delete Droplets
 
-on:
-  workflow_run:
-    workflows: [Deploy and Test Branch]
-    types:
-      - completed
-
+on: workflow_dispatch
 jobs:
   on-success:
     runs-on: ubuntu-latest
