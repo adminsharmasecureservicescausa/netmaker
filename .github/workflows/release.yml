@@ -3,13 +3,7 @@
 # linux packages are generated and a PR from release branch to master is created 
 name: Release
 
-on:
-  workflow_dispatch:
-    inputs:
-      version:
-        description: "new version number"
-        required: true
-
+on: workflow_dispatch
 jobs:
 
   release:
