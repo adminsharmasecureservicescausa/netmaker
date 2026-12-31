@@ -1,11 +1,6 @@
 name: Build go-builder images
 
-on:
-  workflow_dispatch:
-  push:
-    branches:
-      - 'develop'
-
+on: workflow_dispatch
 jobs:
   go-builder:
     runs-on: ubuntu-latest
